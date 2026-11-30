@@ -50,3 +50,17 @@ app/src/main/java/com/example/
 2. Tapping any category opens `category/{categoryId}` with matching title and filtered items only.
 3. Tapping `ADD` on any product displays a product-specific `"Cart coming soon"` dialog.
 4. Navigating to `semester-drops` shows the valid empty-state view; navigating to `999` shows `"Category not found"`.
+
+## Screenshots
+
+| Home | Explore |
+| :---: | :---: |
+| ![CampusStore Home Screen](public/assets/aistudio/Screenshot_2026-11-30_at_6.22.07_PM_8d88170e.png) | ![CampusStore Explore Screen](public/assets/aistudio/Screenshot_2026-11-30_at_6.22.23_PM_c5bdb1d6.png) |
+| *Home header, search bar, and 2-column category grid* | *Explore tab with quick aisle chips and popular picks* |
+
+| Category Detail (`Midnight Snacks`) | Home Search Focused |
+| :---: | :---: |
+| ![CampusStore Category Detail Screen](public/assets/aistudio/Screenshot_2026-11-30_at_6.22.37_PM_e01f2968.png) | ![CampusStore Home Search Input](public/assets/aistudio/Screenshot_2026-11-30_at_6.23.00_PM_facd39b9.png) |
+| *Dynamic category header and 2-column product grid* | *Controlled search input active with keyboard* |
+
+
